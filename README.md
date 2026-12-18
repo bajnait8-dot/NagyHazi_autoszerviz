@@ -1,2 +1,1 @@
-# NagyHazi_autoszerviz
-BME-VIK nagyhazi
+Nagyházi szervíz törölve
